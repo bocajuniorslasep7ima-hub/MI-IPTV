@@ -5,177 +5,175 @@ https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 #EXTINF:-1,ARG | CANAL 26
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
-#EXTINF:-1,ARG EL TRECE INT
+#EXTINF:-1,ARG | EL TRECE INT
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
-#EXTINF:-1,ARG EL TRECE
+#EXTINF:-1,ARG | EL TRECE
 http://181.209.38.115:8000/play/a00n/index.m3u8?hl
-#EXTINF:-1,ARG TELEFE
+#EXTINF:-1,ARG | TELEFE
 http://45.188.229.33:8000/play/a1dm/index.m3u8
-#EXTINF:-1,ARG TN
+#EXTINF:-1,ARG | TN
 http://181.209.38.115:8000/play/a032/index.m3u8?hl
-#EXTINF:-1,ARG EL NUEVE
+#EXTINF:-1,ARG | EL NUEVE
 http://15.204.246.24:8080/elnueveHD/index.m3u8
-#EXTINF:-1,ARG C5N buscar
+#EXTINF:-1,ARG | C5N buscar
 http://planettvweb.com:8091/Schnyder56/VLap5784d/11863
-#EXTINF:-1,ARG TV PUBLICA
+#EXTINF:-1,ARG | TV PUBLICA
 https://cdn-zapster-ros.trapemn.tv:1936/zapster-hls/tvpublica.stream/chunks.m3u8
-#EXTINF:-1,ARG CRONICA TV buscar
+#EXTINF:-1,ARG | CRONICA TV buscar
 http://planettvweb.com:8091/Schnyder56/VLap5784d/11894
 
 
-#EXTINF:-1,DB DISNEY CHANNEL
+#EXTINF:-1,DB | DISNEY CHANNEL
 http://38.210.3.64:8090/play/a0j9/index.m3u8
-#EXTINF:-1,DB DISNEY JR
+#EXTINF:-1,DB | DISNEY JR
 http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
-#EXTINF:-1,DB NICK
+#EXTINF:-1,DB | NICK
 http://38.210.3.64:8090/play/a0d3/index.m3u8
-#EXTINF:-1,DB NICKTEEN
+#EXTINF:-1,DB | NICKTEEN
 https://jmp2.uk/plu-5fab09a8749b1a00077d35d2.m3u8
-#EXTINF:-1,DB NICKTOON
+#EXTINF:-1,DB | NICKTOON
 https://jmp2.uk/plu-645952687cb4b100084ed52e.m3u8
-#EXTINF:-1,DB NICK JR
+#EXTINF:-1,DB | NICK JR
 https://jmp2.uk/plu-5ddd7cb2cbb9010009b4fe32.m3u8
-#EXTINF:-1,DB TOONCAST
+#EXTINF:-1,DB | TOONCAST
 http://181.78.8.199:8000/play/a09g/index.m3u8
-#EXTINF:-1,DB CARTOON NETWORK
+#EXTINF:-1,DB | CARTOON NETWORK
 http://181.78.8.199:8000/play/a095/index.m3u8
-#EXTINF:-1,DB CARTOONITO
+#EXTINF:-1,DB | CARTOONITO
 http://181.78.8.199:8000/play/a09f/index.m3u8
-#EXTINF:-1,DB ADULT SWIM
+#EXTINF:-1,DB | ADULT SWIM
 http://45.188.229.33:8000/play/a1dp/index.m3u8
-#EXTINF:-1,DB DISCOVERY KIDS
+#EXTINF:-1,DB | DISCOVERY KIDS
 http://181.78.8.199:8000/play/a070/index.m3u8
 
 
-#EXTINF:-1,CN GOLDEN
+#EXTINF:-1,CN | GOLDEN
 http://186.33.57.100:8000/play/a2g9/index.m3u8
-#EXTINF:-1,CN GOLDEN EGDE
+#EXTINF:-1,CN | GOLDEN EGDE
 http://186.33.57.100:8000/play/a26y/index.m3u8
-#EXTINF:-1,CN GOLDEN PREMIER
+#EXTINF:-1,CN | GOLDEN PREMIER
 http://186.33.57.100:8000/play/a14c/index.m3u8
-#EXTINF:-1,CN CINECANAL
+#EXTINF:-1,CN | CINECANAL
 http://38.210.3.64:8090/play/a0iy/index.m3u8
-#EXTINF:-1,CN SONY CHANNEL
+#EXTINF:-1,CN | SONY CHANNEL
 http://38.210.3.64:8090/play/a0it/index.m3u8
-#EXTINF:-1,CN SONY MOVIES
-https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
-#EXTINF:-1,CN HBO
+#EXTINF:-1,CN | HBO
 http://38.210.3.64:8090/play/a0h9/index.m3u8
-#EXTINF:-1,CN HBO 2
+#EXTINF:-1,CN | HBO 2
 http://45.228.234.30:16000/play/a009/index.m3u8
-#EXTINF:-1,CN HBO POP
+#EXTINF:-1,CN | HBO POP
 http://187.102.208.209:8000/play/a04p/index.m3u8
-#EXTINF:-1,CN HBO FAMILY
+#EXTINF:-1,CN | HBO FAMILY
 http://38.210.3.64:8090/play/a0h5/index.m3u8
-#EXTINF:-1,CN HBO PLUS
+#EXTINF:-1,CN | HBO PLUS
 http://45.5.116.228:8000/play/a0l4/index.m3u8
-#EXTINF:-1,CN HBO SIGNATURE
+#EXTINF:-1,CN | HBO SIGNATURE
 http://45.186.254.75:8000/play/a0bm/index.m3u8
-#EXTINF:-1,CN HBO XTREME
+#EXTINF:-1,CN | HBO XTREME
 http://38.210.3.64:8090/play/a0j0/index.m3u8
-#EXTINF:-1,CN HBO MUNDI
+#EXTINF:-1,CN | HBO MUNDI
 http://192.141.98.91:8000/play/a1tk/index.m3u8
-#EXTINF:-1,CN TNT
+#EXTINF:-1,CN | TNT
 http://38.210.3.64:8090/play/a0is/index.m3u8
-#EXTINF:-1,CN TNT SERIES
+#EXTINF:-1,CN | TNT SERIES
 http://38.210.3.64:8090/play/a0ix/index.m3u8
-#EXTINF:-1,CN SPACE
+#EXTINF:-1,CN | SPACE
 http://45.171.64.30:6060/play/a04n/index.m3u8
-#EXTINF:-1,CN STAR CHANNEL
+#EXTINF:-1,CN | STAR CHANNEL
 http://38.210.3.64:8090/play/a0iw/index.m3u8
-#EXTINF:-1,CN AXN
+#EXTINF:-1,CN | AXN
 http://38.210.3.64:8090/play/a0iz/index.m3u8
-#EXTINF:-1,CN UNIVERSAL TV
+#EXTINF:-1,CN | UNIVERSAL TV
 http://181.78.79.131:8000/play/a0mw
-#EXTINF:-1,CN STUDIO UNIVERSAL
+#EXTINF:-1,CN | STUDIO UNIVERSAL
 http://181.78.8.199:8000/play/a0ce/index.m3u8
-#EXTINF:-1,CN WARNER TV
+#EXTINF:-1,CN | WARNER TV
 http://45.228.234.30:16000/play/a01o/index.m3u8
-#EXTINF:-1,CN FX
+#EXTINF:-1,CN | FX
 http://181.78.8.199:8000/play/a0ds/index.m3u8
-#EXTINF:-1,CN A&E
+#EXTINF:-1,CN | A&E
 http://38.210.3.64:8090/play/a0nn/index.m3u8
-#EXTINF:-1,CN AMC
+#EXTINF:-1,CN | AMC
 http://38.210.3.64:8090/play/a0hp/index.m3u8
-#EXTINF:-1,CN AMC SERIES
+#EXTINF:-1,CN | AMC SERIES
 https://cdnbarinas.tvzamora.com/amcseries/index.m3u8
-#EXTINF:-1,CN COMEDY CENTRAL
+#EXTINF:-1,CN | COMEDY CENTRAL
 http://38.210.3.64:8090/play/a0do/index.m3u8
-#EXTINF:-1,CN FMH FAMILY
+#EXTINF:-1,CN | FMH FAMILY
 http://38.210.3.64:8090/play/a0gj/index.m3u8
-#EXTINF:-1,CN FMH KIDS
+#EXTINF:-1,CN | FMH KIDS
 http://38.210.3.64:8090/play/a0gk/index.m3u8
-#EXTINF:-1,CN FMH MOVIE
+#EXTINF:-1,CN | FMH MOVIE
 http://38.210.3.64:8090/play/a0gl/index.m3u8
-#EXTINF:-1,CN MTV
+#EXTINF:-1,CN | MTV
 http://38.210.3.64:8090/play/a0ew/index.m3u8
-#EXTINF:-1,CN DHE
+#EXTINF:-1,CN | DHE
 http://181.78.8.199:8000/play/a086/index.m3u8
-#EXTINF:-1,CN UNIVERSAL CINEMA
+#EXTINF:-1,CN | UNIVERSAL CINEMA
 http://38.56.111.14:8000/play/a046/index.m3u8
-#EXTINF:-1,CN UNIVERSAL COMEDY
+#EXTINF:-1,CN | UNIVERSAL COMEDY
 http://38.56.111.14:8000/play/a047/index.m3u8
-#EXTINF:-1,CN UNIVERSAL CRIME
+#EXTINF:-1,CN | UNIVERSAL CRIME
 http://38.56.111.14:8000/play/a048/index.m3u8
-#EXTINF:-1,CN UNIVERSAL PREMIERE
+#EXTINF:-1,CN | UNIVERSAL PREMIERE
 http://38.56.111.14:8000/play/a049/index.m3u8
-#EXTINF:-1,CN UNIVERSAL REALITY
+#EXTINF:-1,CN | UNIVERSAL REALITY
 http://38.56.111.14:8000/play/a04a/index.m3u8
 
 
-#EXTINF:-1,DP TYC SPORTS FAN
+#EXTINF:-1,DP | TYC SPORTS FAN
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
-#EXTINF:-1,DP TYC SPORTS
+#EXTINF:-1,DP | TYC SPORTS
 http://181.232.188.21:8282/play/a05h/index.m3u8
-#EXTINF:-1,DP ESPN 1
+#EXTINF:-1,DP | ESPN 1
 http://38.210.3.64:8090/play/a0np/index.m3u8
-#EXTINF:-1,DP ESPN 2
+#EXTINF:-1,DP | ESPN 2
 http://38.210.3.64:8090/play/a0k8/index.m3u8
-#EXTINF:-1,DP ESPN 3
+#EXTINF:-1,DP | ESPN 3
 http://38.210.3.64:8090/play/a0jb/index.m3u8
-#EXTINF:-1,DP ESPN 4
+#EXTINF:-1,DP | ESPN 4
 http://38.210.3.64:8090/play/a0jc/index.m3u8
-#EXTINF:-1,DP ESPN 5
+#EXTINF:-1,DP | ESPN 5
 http://38.210.3.64:8090/play/a0jd/index.m3u8
-#EXTINF:-1,DP ESPN 6
+#EXTINF:-1,DP | ESPN 6
 http://38.210.3.64:8090/play/a0dj/index.m3u8
-#EXTINF:-1,DP ESPN 7
+#EXTINF:-1,DP | ESPN 7
 http://38.210.3.64:8090/play/a0e6/index.m3u8
-#EXTINF:-1,DP ESPN PREMIUM
+#EXTINF:-1,DP | ESPN PREMIUM
 http://181.209.38.115:8000/play/a00f/index.m3u8?hl
-#EXTINF:-1,DP DSPORTS
+#EXTINF:-1,DP | DSPORTS
 http://191.97.59.33:8000/play/a09t/index.m3u8
-#EXTINF:-1,DP DSPORTS 2
+#EXTINF:-1,DP | DSPORTS 2
 http://38.252.208.34:40000/play/a0l5
-#EXTINF:-1,DP DSPORTS PLUS
+#EXTINF:-1,DP | DSPORTS PLUS
 http://38.210.105.10:8000/play/a0j5/index.m3u8
-#EXTINF:-1,DP TNT SPORTS PREMIUM
+#EXTINF:-1,DP | TNT SPORTS PREMIUM
 http://181.209.38.115:8000/play/a00j/index.m3u8?hl
-#EXTINF:-1,DP FOX SPORTS
+#EXTINF:-1,DP | FOX SPORTS
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
 
 
-#EXTINF:-1,CL HISTORY
+#EXTINF:-1,CL | HISTORY
 http://187.102.208.209:8000/play/a08y/index.m3u8
-#EXTINF:-1,CL HISTORY 2
+#EXTINF:-1,CL | HISTORY 2
 http://181.78.8.199:8000/play/a0ag/index.m3u8
-#EXTINF:-1,CL ANIMAL PLANET
+#EXTINF:-1,CL | ANIMAL PLANET
 http://181.78.8.199:8000/play/a0by/index.m3u8
-#EXTINF:-1,CL DISCOVERY TURBO
+#EXTINF:-1,CL | DISCOVERY TURBO
 http://181.78.8.199:8000/play/a0ci/index.m3u8
-#EXTINF:-1,CL DISCOVERY
+#EXTINF:-1,CL | DISCOVERY
 http://38.210.3.64:8090/play/a0j5/index.m3u8
-#EXTINF:-1,CL DISCOVERY THEATER
+#EXTINF:-1,CL | DISCOVERY THEATER
 http://38.210.3.64:8090/play/a0cx/index.m3u8
-#EXTINF:-1,CL DISCOVERY ID
+#EXTINF:-1,CL | DISCOVERY ID
 http://38.210.3.64:8090/play/a0j8/index.m3u8
-#EXTINF:-1,CL DISCOVERY SCIENCE buscar
+#EXTINF:-1,CL | DISCOVERY SCIENCE buscar
 http://181.78.79.131:8000/play/a0pb
-#EXTINF:-1,CL DISCOVERY WORLD
+#EXTINF:-1,CL | DISCOVERY WORLD
 http://181.78.79.131:8000/play/a0n8
-#EXTINF:-1,CL DISCOVERY TLC
+#EXTINF:-1,CL | DISCOVERY TLC
 http://181.78.8.199:8000/play/a0ch/index.m3u8
-#EXTINF:-1,CL DISCOVERY H&H
+#EXTINF:-1,CL | DISCOVERY H&H
 http://181.78.8.199:8000/play/a071/index.m3u8
-#EXTINF:-1,CL NAT GEO
+#EXTINF:-1,CL | NAT GEO
 http://38.210.3.64:8090/play/a0j7/index.m3u8
