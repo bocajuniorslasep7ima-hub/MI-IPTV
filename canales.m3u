@@ -1,9 +1,9 @@
 #EXTM3U
-#EXTINF:-1,ARG A24
+#EXTINF:-1,ARG | A24
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
-#EXTINF:-1,ARG AMERICA TV
+#EXTINF:-1,ARG | AMERICA TV
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
-#EXTINF:-1,ARG CANAL 26
+#EXTINF:-1,ARG | CANAL 26
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 #EXTINF:-1,ARG EL TRECE INT
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
