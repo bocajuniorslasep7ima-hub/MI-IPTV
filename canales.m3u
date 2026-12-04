@@ -9,20 +9,21 @@ https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 #EXTINF:-1,ARG EL TRECE
 http://181.209.38.115:8000/play/a00n/index.m3u8?hl
-#EXTINF:-1,ARG TELEFE buscar
-http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
+#EXTINF:-1,ARG TELEFE
+http://45.188.229.33:8000/play/a1dm/index.m3u8
 #EXTINF:-1,ARG TN
 http://181.209.38.115:8000/play/a032/index.m3u8?hl
 #EXTINF:-1,ARG EL NUEVE
 http://15.204.246.24:8080/elnueveHD/index.m3u8
 #EXTINF:-1,ARG C5N buscar
 http://planettvweb.com:8091/Schnyder56/VLap5784d/11863
-#EXTINF:-1,ARG TV PUBLICA buscar
-http://planettvweb.com:8091/Schnyder56/VLap5784d/14415
+#EXTINF:-1,ARG TV PUBLICA
+https://cdn-zapster-ros.trapemn.tv:1936/zapster-hls/tvpublica.stream/chunks.m3u8
 #EXTINF:-1,ARG CRONICA TV buscar
 http://planettvweb.com:8091/Schnyder56/VLap5784d/11894
 
-#EXTINF:-1,DB DISNEY CH
+
+#EXTINF:-1,DB DISNEY CHANNEL
 http://38.210.3.64:8090/play/a0j9/index.m3u8
 #EXTINF:-1,DB DISNEY JR
 http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
@@ -40,15 +41,24 @@ http://181.78.8.199:8000/play/a09g/index.m3u8
 http://181.78.8.199:8000/play/a095/index.m3u8
 #EXTINF:-1,DB CARTOONITO
 http://181.78.8.199:8000/play/a09f/index.m3u8
-#EXTINF:-1,DB ADULT SWIM buscar
-http://38.210.3.64:8090/play/a0jx/index.m3u8
+#EXTINF:-1,DB ADULT SWIM
+http://45.188.229.33:8000/play/a1dp/index.m3u8
 #EXTINF:-1,DB DISCOVERY KIDS
 http://181.78.8.199:8000/play/a070/index.m3u8
 
+
+#EXTINF:-1,CN GOLDEN
+http://186.33.57.100:8000/play/a2g9/index.m3u8
+#EXTINF:-1,CN GOLDEN EGDE
+http://186.33.57.100:8000/play/a26y/index.m3u8
+#EXTINF:-1,CN GOLDEN PREMIER
+http://186.33.57.100:8000/play/a14c/index.m3u8
 #EXTINF:-1,CN CINECANAL
 http://38.210.3.64:8090/play/a0iy/index.m3u8
-#EXTINF:-1,CN SONY
+#EXTINF:-1,CN SONY CHANNEL
 http://38.210.3.64:8090/play/a0it/index.m3u8
+#EXTINF:-1,CN SONY MOVIES
+https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 #EXTINF:-1,CN HBO
 http://38.210.3.64:8090/play/a0h9/index.m3u8
 #EXTINF:-1,CN HBO 2
@@ -59,8 +69,12 @@ http://187.102.208.209:8000/play/a04p/index.m3u8
 http://38.210.3.64:8090/play/a0h5/index.m3u8
 #EXTINF:-1,CN HBO PLUS
 http://45.5.116.228:8000/play/a0l4/index.m3u8
+#EXTINF:-1,CN HBO SIGNATURE
+http://45.186.254.75:8000/play/a0bm/index.m3u8
 #EXTINF:-1,CN HBO XTREME
 http://38.210.3.64:8090/play/a0j0/index.m3u8
+#EXTINF:-1,CN HBO MUNDI
+http://192.141.98.91:8000/play/a1tk/index.m3u8
 #EXTINF:-1,CN TNT
 http://38.210.3.64:8090/play/a0is/index.m3u8
 #EXTINF:-1,CN TNT SERIES
@@ -83,6 +97,8 @@ http://181.78.8.199:8000/play/a0ds/index.m3u8
 http://38.210.3.64:8090/play/a0nn/index.m3u8
 #EXTINF:-1,CN AMC
 http://38.210.3.64:8090/play/a0hp/index.m3u8
+#EXTINF:-1,CN AMC SERIES
+https://cdnbarinas.tvzamora.com/amcseries/index.m3u8
 #EXTINF:-1,CN COMEDY CENTRAL
 http://38.210.3.64:8090/play/a0do/index.m3u8
 #EXTINF:-1,CN FMH FAMILY
@@ -95,11 +111,22 @@ http://38.210.3.64:8090/play/a0gl/index.m3u8
 http://38.210.3.64:8090/play/a0ew/index.m3u8
 #EXTINF:-1,CN DHE
 http://181.78.8.199:8000/play/a086/index.m3u8
+#EXTINF:-1,CN UNIVERSAL CINEMA
+http://38.56.111.14:8000/play/a046/index.m3u8
+#EXTINF:-1,CN UNIVERSAL COMEDY
+http://38.56.111.14:8000/play/a047/index.m3u8
+#EXTINF:-1,CN UNIVERSAL CRIME
+http://38.56.111.14:8000/play/a048/index.m3u8
+#EXTINF:-1,CN UNIVERSAL PREMIERE
+http://38.56.111.14:8000/play/a049/index.m3u8
+#EXTINF:-1,CN UNIVERSAL REALITY
+http://38.56.111.14:8000/play/a04a/index.m3u8
+
 
 #EXTINF:-1,DP TYC SPORTS FAN
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
-#EXTINF:-1,DP TYC SPORTS buscar
-http://planettvweb.com:8091/Schnyder56/VLap5784d/20327
+#EXTINF:-1,DP TYC SPORTS
+http://181.232.188.21:8282/play/a05h/index.m3u8
 #EXTINF:-1,DP ESPN 1
 http://38.210.3.64:8090/play/a0np/index.m3u8
 #EXTINF:-1,DP ESPN 2
@@ -118,10 +145,15 @@ http://38.210.3.64:8090/play/a0e6/index.m3u8
 http://181.209.38.115:8000/play/a00f/index.m3u8?hl
 #EXTINF:-1,DP DSPORTS
 http://191.97.59.33:8000/play/a09t/index.m3u8
+#EXTINF:-1,DP DSPORTS PLUS
+http://38.210.105.10:8000/play/a0j5/index.m3u8
 #EXTINF:-1,DP TNT SPORTS PREMIUM
 http://181.209.38.115:8000/play/a00j/index.m3u8?hl
 #EXTINF:-1,DP FOX SPORTS
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
+#EXTINF:-1,DP FOX SPORTS 2
+http://45.188.229.33:8000/play/a1b1/index.m3u8
+
 
 #EXTINF:-1,CL HISTORY
 http://187.102.208.209:8000/play/a08y/index.m3u8
