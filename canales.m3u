@@ -145,14 +145,14 @@ http://38.210.3.64:8090/play/a0e6/index.m3u8
 http://181.209.38.115:8000/play/a00f/index.m3u8?hl
 #EXTINF:-1,DP DSPORTS
 http://191.97.59.33:8000/play/a09t/index.m3u8
+#EXTINF:-1,DP DSPORTS 2
+http://38.252.208.34:40000/play/a0l5
 #EXTINF:-1,DP DSPORTS PLUS
 http://38.210.105.10:8000/play/a0j5/index.m3u8
 #EXTINF:-1,DP TNT SPORTS PREMIUM
 http://181.209.38.115:8000/play/a00j/index.m3u8?hl
 #EXTINF:-1,DP FOX SPORTS
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
-#EXTINF:-1,DP FOX SPORTS 2
-http://45.188.229.33:8000/play/a1b1/index.m3u8
 
 
 #EXTINF:-1,CL HISTORY
@@ -179,5 +179,3 @@ http://181.78.8.199:8000/play/a0ch/index.m3u8
 http://181.78.8.199:8000/play/a071/index.m3u8
 #EXTINF:-1,CL NAT GEO
 http://38.210.3.64:8090/play/a0j7/index.m3u8
-#EXTINF:-1,CL EL GOURMET
-https://cdnbarinas.tvzamora.com/elgourmet/index.m3u8
