@@ -47,12 +47,6 @@ http://45.188.229.33:8000/play/a1dp/index.m3u8
 http://181.78.8.199:8000/play/a070/index.m3u8
 
 
-#EXTINF:-1,CN | GOLDEN
-http://186.33.57.100:8000/play/a2g9/index.m3u8
-#EXTINF:-1,CN | GOLDEN EGDE
-http://186.33.57.100:8000/play/a26y/index.m3u8
-#EXTINF:-1,CN | GOLDEN PREMIER
-http://186.33.57.100:8000/play/a14c/index.m3u8
 #EXTINF:-1,CN | CINECANAL
 http://38.210.3.64:8090/play/a0iy/index.m3u8
 #EXTINF:-1,CN | SONY CHANNEL
@@ -124,7 +118,7 @@ http://38.56.111.14:8000/play/a04a/index.m3u8
 #EXTINF:-1,DP | TYC SPORTS FAN
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:-1,DP | TYC SPORTS
-http://181.232.188.21:8282/play/a05h/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/60.m3u8
 #EXTINF:-1,DP | ESPN 1
 http://38.210.3.64:8090/play/a0np/index.m3u8
 #EXTINF:-1,DP | ESPN 2
