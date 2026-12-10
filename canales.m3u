@@ -23,9 +23,9 @@ http://200.80.230.125:5056/Live/04da096ba8a272db444ccd90d7ca36c4/tvpublica.playl
 http://200.80.230.125:5056/Live/04da096ba8a272db444ccd90d7ca36c4/CronicaTv.playlist.m3u8
 #EXTINF:-1,ARG | MISIONES CUATRO
 https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8
-#EXTINF:-1,ARG | CANAL SEIS POSADAS
+#EXTINF:-1,ARG | CANAL 6 POSADAS
 https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8
-#EXTINF:-1,ARG | CANAL CUATRO POSADAS
+#EXTINF:-1,ARG | CANAL 4 POSADAS
 https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8
 #EXTINF:-1,ARG | CANAL DOCE MISIONES
 http://200.80.230.125:5056/Live/04da096ba8a272db444ccd90d7ca36c4/docemisiones.playlist.m3u8
@@ -37,9 +37,9 @@ http://38.210.3.64:8090/play/a0j9/index.m3u8
 http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
 #EXTINF:-1,DB | NICK
 http://38.210.3.64:8090/play/a0d3/index.m3u8
-#EXTINF:-1,DB | NICKTEEN
+#EXTINF:-1,DB | NICK TEEN
 https://jmp2.uk/plu-5fab09a8749b1a00077d35d2.m3u8
-#EXTINF:-1,DB | NICKTOON
+#EXTINF:-1,DB | NICK TOON
 https://jmp2.uk/plu-645952687cb4b100084ed52e.m3u8
 #EXTINF:-1,DB | NICK JR
 https://jmp2.uk/plu-5ddd7cb2cbb9010009b4fe32.m3u8
@@ -137,7 +137,7 @@ http://181.209.38.115:8000/play/a00f/index.m3u8?hl
 http://45.188.229.33:8000/play/a1iw/index.m3u8
 #EXTINF:-1,DP | DSPORTS 2
 http://38.252.208.34:40000/play/a0l5
-#EXTINF:-1,DP | DSPORTS PLUS
+#EXTINF:-1,DP | DSPORTS +
 http://38.210.105.10:8000/play/a0j5/index.m3u8
 #EXTINF:-1,DP | TNT SPORTS PREMIUM
 http://181.209.38.115:8000/play/a00j/index.m3u8?hl
