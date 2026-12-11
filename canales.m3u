@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1,ARG | A24
+#EXTINF:-1,ARG | A24 b
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 #EXTINF:-1,ARG | AMERICA TV
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
@@ -37,7 +37,7 @@ http://200.80.230.125:5056/Live/04da096ba8a272db444ccd90d7ca36c4/lntv.playlist.m
 http://15.204.246.24:8080/DisneyHD/index.m3u8
 #EXTINF:-1,DB | DISNEY JR
 http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
-#EXTINF:-1,DB | NICK
+#EXTINF:-1,DB | NICK b
 http://38.210.3.64:8090/play/a0d3/index.m3u8
 #EXTINF:-1,DB | NICK TEEN
 https://jmp2.uk/plu-5fab09a8749b1a00077d35d2.m3u8
@@ -63,8 +63,12 @@ http://srv3.zcast.com.br/sim1al5/sim1al5/playlist.m3u8
 https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8
 #EXTINF:-1,DB | PLUTO TV ANIME
 https://jmp2.uk/plu-5dcde17bf6591d0009839e02.m3u8
+#EXTINF:-1,DB | CANAL INFANTIL
+http://181.78.8.199:8000/play/a09o/index.m3u8
 
 
+#EXTINF:-1,CN | CINEMAX
+https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
 #EXTINF:-1,CN | CINECANAL
 http://181.78.8.199:8000/play/a0bz/index.m3u8
 #EXTINF:-1,CN | SONY CHANNEL
@@ -76,18 +80,18 @@ http://45.228.234.30:16000/play/a009/index.m3u8
 #EXTINF:-1,CN | HBO POP
 http://45.188.229.33:8000/play/a139/index.m3u8
 #EXTINF:-1,CN | HBO FAMILY
-http://38.210.3.64:8090/play/a0h5/index.m3u8
+http://15.204.246.24:8080/HBOFamilyHD/index.m3u8
 #EXTINF:-1,CN | HBO PLUS
 http://45.5.116.228:8000/play/a0l4/index.m3u8
 #EXTINF:-1,CN | HBO SIGNATURE
 http://45.186.254.75:8000/play/a0bm/index.m3u8
 #EXTINF:-1,CN | HBO XTREME
-http://38.210.3.64:8090/play/a0j0/index.m3u8
+http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
 #EXTINF:-1,CN | HBO MUNDI
 http://192.141.98.91:8000/play/a1tk/index.m3u8
 #EXTINF:-1,CN | TNT
-http://38.210.3.64:8090/play/a0is/index.m3u8
-#EXTINF:-1,CN | TNT SERIES
+http://45.171.64.30:6060/play/a03i/index.m3u8
+#EXTINF:-1,CN | TNT SERIES b
 http://38.210.3.64:8090/play/a0ix/index.m3u8
 #EXTINF:-1,CN | SPACE
 http://45.171.64.30:6060/play/a04n/index.m3u8
@@ -98,11 +102,11 @@ http://45.188.229.33:8000/play/a1kr/index.m3u8
 #EXTINF:-1,CN | UNIVERSAL TV
 http://181.78.79.131:8000/play/a0mw
 #EXTINF:-1,CN | STUDIO UNIVERSAL
-http://181.78.8.199:8000/play/a0ce/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
 #EXTINF:-1,CN | WARNER TV
 http://45.228.234.30:16000/play/a01o/index.m3u8
 #EXTINF:-1,CN | FX
-http://181.78.8.199:8000/play/a0ds/index.m3u8
+http://15.204.246.24:8080/FXHD/index.m3u8
 #EXTINF:-1,CN | A&E
 http://45.188.229.33:8000/play/a1al/index.m3u8
 #EXTINF:-1,CN | AMC
@@ -110,7 +114,7 @@ http://45.188.229.33:8000/play/a1jn/index.m3u8
 #EXTINF:-1,CN | AMC SERIES
 https://cdnbarinas.tvzamora.com/amcseries/index.m3u8
 #EXTINF:-1,CN | COMEDY CENTRAL
-http://38.210.3.64:8090/play/a0do/index.m3u8
+http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 #EXTINF:-1,CN | MTV
 http://181.78.8.199:8000/play/a0ad/index.m3u8
 #EXTINF:-1,CN | DHE
@@ -129,8 +133,6 @@ http://38.56.111.14:8000/play/a04a/index.m3u8
 http://181.78.8.199:8000/play/a09p/index.m3u8
 #EXTINF:-1,CN | CINE HISPANO
 http://181.78.8.199:8000/play/a09n/index.m3u8
-#EXTINF:-1,CN | CINE INFANTIL
-http://181.78.8.199:8000/play/a09o/index.m3u8
 #EXTINF:-1,CN | PLUTO TV CINE ESTELAR
 https://jmp2.uk/plu-5dcde437229eff00091b6c30.m3u8
 #EXTINF:-1,CN | PLUTO TV CINE FAMILIA
@@ -179,19 +181,17 @@ http://181.78.8.199:8000/play/a0by/index.m3u8
 http://181.78.8.199:8000/play/a0ci/index.m3u8
 #EXTINF:-1,CL | DISCOVERY
 http://45.188.229.33:8000/play/a1ds/index.m3u8
-#EXTINF:-1,CL | DISCOVERY THEATER
+#EXTINF:-1,CL | DISCOVERY THEATER b
 http://38.210.3.64:8090/play/a0cx/index.m3u8
-#EXTINF:-1,CL | DISCOVERY ID
+#EXTINF:-1,CL | DISCOVERY ID 
 http://181.78.8.199:8000/play/a07j/index.m3u8
-#EXTINF:-1,CL | DISCOVERY SCIENCE buscar
-http://181.78.79.131:8000/play/a0pb
+#EXTINF:-1,CL | DISCOVERY SCIENCE
+https://cdnbarinas.tvzamora.com/dscience/index.m3u8
 #EXTINF:-1,CL | DISCOVERY WORLD
 http://181.78.79.131:8000/play/a0n8
 #EXTINF:-1,CL | DISCOVERY TLC
 http://181.78.8.199:8000/play/a0ch/index.m3u8
-#EXTINF:-1,CL | DISCOVERY H&H sd
-http://45.188.229.33:8000/play/a0v1/index.m3u8
-#EXTINF:-1,CL | NAT GEO
+#EXTINF:-1,CL | DISCOVERY H&H
+http://181.78.8.199:8000/play/a071/index.m3u8
+#EXTINF:-1,CL | NAT GEO b
 http://38.210.3.64:8090/play/a0j7/index.m3u8
-#EXTINF:-1,CL | EL GOURMET
-http://15.204.246.24:8080/ElGourmetHD/index.m3u8
