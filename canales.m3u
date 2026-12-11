@@ -34,8 +34,7 @@ http://200.80.230.125:5056/Live/04da096ba8a272db444ccd90d7ca36c4/lntv.playlist.m
 
 
 #EXTINF:-1,DB | DISNEY CHANNEL
-http://181.78.8.199:8000/play/a0dn/index.m3u8
-
+http://15.204.246.24:8080/DisneyHD/index.m3u8
 #EXTINF:-1,DB | DISNEY JR
 http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
 #EXTINF:-1,DB | NICK
@@ -58,9 +57,9 @@ http://181.78.8.199:8000/play/a09f/index.m3u8
 http://45.188.229.33:8000/play/a1dp/index.m3u8
 #EXTINF:-1,DB | DISCOVERY KIDS
 http://181.78.8.199:8000/play/a070/index.m3u8
-#EXTINF:-1,DB | LOS SIMPSONS
+#EXTINF:-1,DB | PLUTO TV LOS SIMPSONS
 http://srv3.zcast.com.br/sim1al5/sim1al5/playlist.m3u8
-#EXTINF:-1,DB | SOUTH PARK
+#EXTINF:-1,DB | PLUTO TV SOUTH PARK
 https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8
 #EXTINF:-1,DB | PLUTO TV ANIME
 https://jmp2.uk/plu-5dcde17bf6591d0009839e02.m3u8
@@ -71,7 +70,7 @@ http://181.78.8.199:8000/play/a0bz/index.m3u8
 #EXTINF:-1,CN | SONY CHANNEL
 http://181.78.8.199:8000/play/a0e6/index.m3u8
 #EXTINF:-1,CN | HBO
-http://38.210.3.64:8090/play/a0h9/index.m3u8
+https://streaming.onnethn.com/HBO/playlist.m3u8
 #EXTINF:-1,CN | HBO 2
 http://45.228.234.30:16000/play/a009/index.m3u8
 #EXTINF:-1,CN | HBO POP
@@ -132,28 +131,10 @@ http://181.78.8.199:8000/play/a09p/index.m3u8
 http://181.78.8.199:8000/play/a09n/index.m3u8
 #EXTINF:-1,CN | CINE INFANTIL
 http://181.78.8.199:8000/play/a09o/index.m3u8
-#EXTINF:-1,CN | PLUTO TV CINE ACCION
-https://jmp2.uk/plu-5dcb62e63d4d8f0009f36881.m3u8
-#EXTINF:-1,CN | PLUTO TV CINE CLASICO
-https://jmp2.uk/plu-609059dc63be6e0007b4eca6.m3u8
-#EXTINF:-1,CN | PLUTO TV CINE COMEDIA
-https://jmp2.uk/plu-5dcdde78f080d900098550e4.m3u8
-#EXTINF:-1,CN | PLUTO TV CINE CRIMEN
-https://jmp2.uk/plu-624af40c004f8000079b784d.m3u8
-#EXTINF:-1,CN | PLUTO TV CINE DRAMA
-https://jmp2.uk/plu-5dcddfcb229eff00091b6bdf.m3u8
 #EXTINF:-1,CN | PLUTO TV CINE ESTELAR
 https://jmp2.uk/plu-5dcde437229eff00091b6c30.m3u8
 #EXTINF:-1,CN | PLUTO TV CINE FAMILIA
 https://jmp2.uk/plu-5dd6ddb30a1d8a000908ed4c.m3u8
-#EXTINF:-1,CN | PLUTO TV SERIES
-https://jmp2.uk/plu-5dcde1317578340009b751d0.m3u8
-#EXTINF:-1,CN | PLUTO TV SERIES DE ACCION
-https://jmp2.uk/plu-6479ff1c17f5e10008ad2797.m3u8
-#EXTINF:-1,CN | PLUTO TV SERIES DE AVENTURA Y FANTASIA
-https://jmp2.uk/plu-65662c1357fe4a00086b3eb1.m3u8
-#EXTINF:-1,CN | PLUTO TV SERIES DE COMEDIA
-https://jmp2.uk/plu-655f626d57fe4a00085c7c3e.m3u8
 
 
 #EXTINF:-1,DP | ESPN 1
@@ -208,9 +189,9 @@ http://181.78.79.131:8000/play/a0pb
 http://181.78.79.131:8000/play/a0n8
 #EXTINF:-1,CL | DISCOVERY TLC
 http://181.78.8.199:8000/play/a0ch/index.m3u8
-#EXTINF:-1,CL | DISCOVERY H&H
+#EXTINF:-1,CL | DISCOVERY H&H sd
 http://45.188.229.33:8000/play/a0v1/index.m3u8
 #EXTINF:-1,CL | NAT GEO
 http://38.210.3.64:8090/play/a0j7/index.m3u8
-#EXTINF:-1,CL | PLUTO TV AVENTURAS
-https://jmp2.uk/plu-5ddc266f80e3550009136843.m3u8
+#EXTINF:-1,CL | EL GOURMET
+http://15.204.246.24:8080/ElGourmetHD/index.m3u8
