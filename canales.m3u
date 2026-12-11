@@ -1,6 +1,6 @@
 #EXTM3U
-#EXTINF:-1,ARG | A24 b
-https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
+#EXTINF:-1,ARG | A24
+https://www.a24.com/vivo
 #EXTINF:-1,ARG | AMERICA TV
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 #EXTINF:-1,ARG | CANAL 26
@@ -81,7 +81,7 @@ http://45.228.234.30:16000/play/a009/index.m3u8
 http://45.188.229.33:8000/play/a139/index.m3u8
 #EXTINF:-1,CN | HBO FAMILY
 http://15.204.246.24:8080/HBOFamilyHD/index.m3u8
-#EXTINF:-1,CN | HBO PLUS
+#EXTINF:-1,CN | HBO +
 http://45.5.116.228:8000/play/a0l4/index.m3u8
 #EXTINF:-1,CN | HBO SIGNATURE
 http://45.186.254.75:8000/play/a0bm/index.m3u8
@@ -91,8 +91,8 @@ http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
 http://192.141.98.91:8000/play/a1tk/index.m3u8
 #EXTINF:-1,CN | TNT
 http://45.171.64.30:6060/play/a03i/index.m3u8
-#EXTINF:-1,CN | TNT SERIES b
-http://38.210.3.64:8090/play/a0ix/index.m3u8
+#EXTINF:-1,CN | TNT SERIES
+http://181.205.130.194:4000/play/a0fv
 #EXTINF:-1,CN | SPACE
 http://45.171.64.30:6060/play/a04n/index.m3u8
 #EXTINF:-1,CN | STAR CHANNEL
@@ -140,7 +140,7 @@ https://jmp2.uk/plu-5dd6ddb30a1d8a000908ed4c.m3u8
 
 
 #EXTINF:-1,DP | ESPN 1
-http://181.205.130.194:4000/play/a07j
+http://190.60.40.165:1010/play/0kpe/index.m3u8
 #EXTINF:-1,DP | ESPN 2
 https://s2.bufaloweb.com/bufalo4/index.m3u8
 #EXTINF:-1,DP | ESPN 3
