@@ -208,7 +208,7 @@ http://181.78.79.131:8000/play/a0pb
 http://181.78.79.131:8000/play/a0n8
 #EXTINF:-1,CL | DISCOVERY TLC
 http://181.78.8.199:8000/play/a0ch/index.m3u8
-#EXTINF:-1,CL | DISCOVERY H&H sd
+#EXTINF:-1,CL | DISCOVERY H&H
 http://45.188.229.33:8000/play/a0v1/index.m3u8
 #EXTINF:-1,CL | NAT GEO
 http://38.210.3.64:8090/play/a0j7/index.m3u8
