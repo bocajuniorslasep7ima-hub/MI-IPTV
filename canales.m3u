@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1,ARG | A24
-https://www.a24.com/vivo
+http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090622&extension=m3u8
 #EXTINF:-1,ARG | AMERICA TV
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 #EXTINF:-1,ARG | CANAL 26
@@ -14,7 +14,7 @@ http://200.80.230.125:5056/Live/04da096ba8a272db444ccd90d7ca36c4/telefe.playlist
 #EXTINF:-1,ARG | TN
 http://181.209.38.115:8000/play/a032/index.m3u8?hl
 #EXTINF:-1,ARG | EL NUEVE
-http://15.204.246.24:8080/elnueveHD/index.m3u8
+http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090564&extension=m3u8
 #EXTINF:-1,ARG | C5N
 http://200.80.230.125:5056/Live/04da096ba8a272db444ccd90d7ca36c4/c5n.playlist.m3u8
 #EXTINF:-1,ARG | TV PUBLICA
@@ -61,6 +61,10 @@ https://s2.bufaloweb.com/bufalo21/index.m3u8
 http://srv3.zcast.com.br/sim1al5/sim1al5/playlist.m3u8
 #EXTINF:-1,DB | PLUTO TV SOUTH PARK
 https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8
+#EXTINF:-1,DB | PLUTO TV BOB ESPONJA
+https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
+#EXTINF:-1,DB | PLUTO TV INUYASHA
+https://jmp2.uk/plu-66b26665d512590008c507b7.m3u8
 #EXTINF:-1,DB | PLUTO TV ANIME
 https://jmp2.uk/plu-5dcde17bf6591d0009839e02.m3u8
 #EXTINF:-1,DB | CANAL INFANTIL
@@ -80,21 +84,17 @@ https://s2.bufaloweb.com/bufalo25/index.m3u8
 #EXTINF:-1,CN | SONY CHANNEL
 http://181.78.8.199:8000/play/a0e6/index.m3u8
 #EXTINF:-1,CN | HBO
-https://s2.bufaloweb.com/bufalo15/index.m3u8
+http://38.190.100.202:8000/play/a0bc/index.m3u8
 #EXTINF:-1,CN | HBO 2
-https://s2.bufaloweb.com/bufalo1/index.m3u8
+http://38.190.100.202:8000/play/a04d/index.m3u8
 #EXTINF:-1,CN | HBO POP
 http://45.188.229.33:8000/play/a139/index.m3u8
 #EXTINF:-1,CN | HBO FAMILY
-https://s2.bufaloweb.com/bufalo16/index.m3u8
+http://38.190.100.202:8000/play/a0ba/index.m3u8
 #EXTINF:-1,CN | HBO +
 http://45.5.116.228:8000/play/a0l4/index.m3u8
-#EXTINF:-1,CN | HBO SIGNATURE
-http://45.186.254.75:8000/play/a0bm/index.m3u8
 #EXTINF:-1,CN | HBO XTREME
 http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
-#EXTINF:-1,CN | HBO MUNDI
-http://192.141.98.91:8000/play/a1tk/index.m3u8
 #EXTINF:-1,CN | TNT
 https://s2.bufaloweb.com/bufalo18/index.m3u8
 #EXTINF:-1,CN | TNT SERIES
@@ -150,7 +150,8 @@ http://181.225.96.99:8000/play/a01v/index.m3u8
 #EXTINF:-1,CN | FMH MOVIES
 http://181.225.96.99:8000/play/a01y/index.m3u8
 
-
+#EXTINF:-1,DP | ESPN 1 ARG
+http://45.188.229.33:8000/play/a1di/index.m3u8
 #EXTINF:-1,DP | ESPN 1
 https://s2.bufaloweb.com/bufalo3/index.m3u8
 #EXTINF:-1,DP | ESPN 2
@@ -161,10 +162,10 @@ https://s2.bufaloweb.com/bufalo5/index.m3u8
 https://s2.bufaloweb.com/bufalo6/index.m3u8
 #EXTINF:-1,DP | ESPN PREMIUM
 http://181.209.38.115:8000/play/a00f/index.m3u8?hl
-#EXTINF:-1,DP | ESPN PRIME
+#EXTINF:-1,DP | AMAZON PRIME
 https://s2.bufaloweb.com/bufalo51/index.m3u8
 #EXTINF:-1,DP | DSPORTS
-http://45.188.229.33:8000/play/a1iw/index.m3u8
+http://45.186.254.75:8000/play/a0en/index.m3u8
 #EXTINF:-1,DP | DSPORTS 2
 http://38.252.208.34:40000/play/a0l5
 #EXTINF:-1,DP | DSPORTS +
@@ -197,8 +198,8 @@ http://181.78.8.199:8000/play/a0by/index.m3u8
 http://181.78.8.199:8000/play/a0ci/index.m3u8
 #EXTINF:-1,CL | DISCOVERY
 https://s2.bufaloweb.com/bufalo24/index.m3u8
-#EXTINF:-1,CL | DISCOVERY THEATER b
-http://38.210.3.64:8090/play/a0cx/index.m3u8
+#EXTINF:-1,CL | DISCOVERY THEATER
+http://45.186.254.75:8000/play/a0fp/index.m3u8
 #EXTINF:-1,CL | DISCOVERY ID 
 http://181.78.8.199:8000/play/a07j/index.m3u8
 #EXTINF:-1,CL | DISCOVERY SCIENCE
@@ -211,5 +212,3 @@ http://181.78.8.199:8000/play/a0ch/index.m3u8
 http://181.78.8.199:8000/play/a071/index.m3u8
 #EXTINF:-1,CL | NAT GEO
 http://181.225.96.99:8000/play/a06w/index.m3u8
-#EXTINF:-1,CL | EL GOURMET
-http://181.225.96.99:8000/play/a065/index.m3u8
