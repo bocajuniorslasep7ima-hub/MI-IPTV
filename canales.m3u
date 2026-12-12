@@ -197,5 +197,5 @@ http://181.78.79.131:8000/play/a0n8
 http://181.78.8.199:8000/play/a0ch/index.m3u8
 #EXTINF:-1,CL | DISCOVERY H&H
 http://181.78.8.199:8000/play/a071/index.m3u8
-#EXTINF:-1,CL | NAT GEO b
+#EXTINF:-1,CL | NAT GEO b 
 http://38.210.3.64:8090/play/a0j7/index.m3u8
