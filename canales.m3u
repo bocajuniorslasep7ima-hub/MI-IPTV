@@ -34,7 +34,7 @@ http://200.80.230.125:5056/Live/04da096ba8a272db444ccd90d7ca36c4/lntv.playlist.m
 
 
 #EXTINF:-1,DB | DISNEY CHANNEL
-http://15.204.246.24:8080/DisneyHD/index.m3u8
+http://181.225.96.99:8000/play/a08g/index.m3u8
 #EXTINF:-1,DB | DISNEY JR
 https://s2.bufaloweb.com/bufalo19/index.m3u8
 #EXTINF:-1,DB | NICK
@@ -65,6 +65,10 @@ https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8
 https://jmp2.uk/plu-5dcde17bf6591d0009839e02.m3u8
 #EXTINF:-1,DB | CANAL INFANTIL
 http://181.78.8.199:8000/play/a09o/index.m3u8
+#EXTINF:-1,DB | FMH ANIMOTION
+http://181.225.96.99:8000/play/a03d/index.m3u8
+#EXTINF:-1,DB | FMH KIDS
+http://181.225.96.99:8000/play/a01w/index.m3u8
 
 
 #EXTINF:-1,CN | CINEMAX
@@ -95,6 +99,8 @@ http://192.141.98.91:8000/play/a1tk/index.m3u8
 https://s2.bufaloweb.com/bufalo18/index.m3u8
 #EXTINF:-1,CN | TNT SERIES
 http://181.205.130.194:4000/play/a0fv
+#EXTINF:-1,CN | TNT NOVELAS
+http://181.225.96.99:8000/play/a06d/index.m3u8
 #EXTINF:-1,CN | SPACE
 https://s2.bufaloweb.com/bufalo16/index.m3u8
 #EXTINF:-1,CN | STAR CHANNEL
@@ -133,10 +139,16 @@ http://38.56.111.14:8000/play/a04a/index.m3u8
 http://181.78.8.199:8000/play/a09p/index.m3u8
 #EXTINF:-1,CN | CINE HISPANO
 http://181.78.8.199:8000/play/a09n/index.m3u8
+#EXTINF:-1,CN | CINE PREMIUM
+http://181.225.190.242:8000/play/a00y
 #EXTINF:-1,CN | PLUTO TV CINE ESTELAR
 https://jmp2.uk/plu-5dcde437229eff00091b6c30.m3u8
 #EXTINF:-1,CN | PLUTO TV CINE FAMILIA
 https://jmp2.uk/plu-5dd6ddb30a1d8a000908ed4c.m3u8
+#EXTINF:-1,CN | FMH FAMILY
+http://181.225.96.99:8000/play/a01v/index.m3u8
+#EXTINF:-1,CN | FMH MOVIES
+http://181.225.96.99:8000/play/a01y/index.m3u8
 
 
 #EXTINF:-1,DP | ESPN 1
@@ -197,5 +209,7 @@ http://181.78.79.131:8000/play/a0n8
 http://181.78.8.199:8000/play/a0ch/index.m3u8
 #EXTINF:-1,CL | DISCOVERY H&H
 http://181.78.8.199:8000/play/a071/index.m3u8
-#EXTINF:-1,CL | NAT GEO b 
-http://38.210.3.64:8090/play/a0j7/index.m3u8
+#EXTINF:-1,CL | NAT GEO
+http://181.225.96.99:8000/play/a06w/index.m3u8
+#EXTINF:-1,CL | EL GOURMET
+http://181.225.96.99:8000/play/a065/index.m3u8
