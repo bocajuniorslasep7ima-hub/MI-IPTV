@@ -36,9 +36,9 @@ http://200.80.230.125:5056/Live/04da096ba8a272db444ccd90d7ca36c4/lntv.playlist.m
 #EXTINF:-1,DB | DISNEY CHANNEL
 http://15.204.246.24:8080/DisneyHD/index.m3u8
 #EXTINF:-1,DB | DISNEY JR
-http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
-#EXTINF:-1,DB | NICK b
-http://38.210.3.64:8090/play/a0d3/index.m3u8
+https://s2.bufaloweb.com/bufalo19/index.m3u8
+#EXTINF:-1,DB | NICK
+https://s2.bufaloweb.com/bufalo20/index.m3u8
 #EXTINF:-1,DB | NICK TEEN
 https://jmp2.uk/plu-5fab09a8749b1a00077d35d2.m3u8
 #EXTINF:-1,DB | NICK TOON
@@ -56,7 +56,7 @@ http://181.78.8.199:8000/play/a09f/index.m3u8
 #EXTINF:-1,DB | ADULT SWIM
 http://45.188.229.33:8000/play/a1dp/index.m3u8
 #EXTINF:-1,DB | DISCOVERY KIDS
-http://181.78.8.199:8000/play/a070/index.m3u8
+https://s2.bufaloweb.com/bufalo21/index.m3u8
 #EXTINF:-1,DB | PLUTO TV LOS SIMPSONS
 http://srv3.zcast.com.br/sim1al5/sim1al5/playlist.m3u8
 #EXTINF:-1,DB | PLUTO TV SOUTH PARK
@@ -68,19 +68,21 @@ http://181.78.8.199:8000/play/a09o/index.m3u8
 
 
 #EXTINF:-1,CN | CINEMAX
-https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
+https://s2.bufaloweb.com/bufalo2/index.m3u8
 #EXTINF:-1,CN | CINECANAL
 http://181.78.8.199:8000/play/a0bz/index.m3u8
+#EXTINF:-1,CN | COMEDY CENTRAL
+https://s2.bufaloweb.com/bufalo25/index.m3u8
 #EXTINF:-1,CN | SONY CHANNEL
 http://181.78.8.199:8000/play/a0e6/index.m3u8
 #EXTINF:-1,CN | HBO
-https://streaming.onnethn.com/HBO/playlist.m3u8
+https://s2.bufaloweb.com/bufalo15/index.m3u8
 #EXTINF:-1,CN | HBO 2
-http://45.228.234.30:16000/play/a009/index.m3u8
+https://s2.bufaloweb.com/bufalo1/index.m3u8
 #EXTINF:-1,CN | HBO POP
 http://45.188.229.33:8000/play/a139/index.m3u8
 #EXTINF:-1,CN | HBO FAMILY
-http://15.204.246.24:8080/HBOFamilyHD/index.m3u8
+https://s2.bufaloweb.com/bufalo16/index.m3u8
 #EXTINF:-1,CN | HBO +
 http://45.5.116.228:8000/play/a0l4/index.m3u8
 #EXTINF:-1,CN | HBO SIGNATURE
@@ -90,11 +92,11 @@ http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
 #EXTINF:-1,CN | HBO MUNDI
 http://192.141.98.91:8000/play/a1tk/index.m3u8
 #EXTINF:-1,CN | TNT
-http://45.171.64.30:6060/play/a03i/index.m3u8
+https://s2.bufaloweb.com/bufalo18/index.m3u8
 #EXTINF:-1,CN | TNT SERIES
 http://181.205.130.194:4000/play/a0fv
 #EXTINF:-1,CN | SPACE
-http://45.171.64.30:6060/play/a04n/index.m3u8
+https://s2.bufaloweb.com/bufalo16/index.m3u8
 #EXTINF:-1,CN | STAR CHANNEL
 http://181.78.8.199:8000/play/a0c9/index.m3u8
 #EXTINF:-1,CN | AXN
@@ -140,7 +142,7 @@ https://jmp2.uk/plu-5dd6ddb30a1d8a000908ed4c.m3u8
 
 
 #EXTINF:-1,DP | ESPN 1
-http://190.60.40.165:1010/play/0kpe/index.m3u8
+https://s2.bufaloweb.com/bufalo3/index.m3u8
 #EXTINF:-1,DP | ESPN 2
 https://s2.bufaloweb.com/bufalo4/index.m3u8
 #EXTINF:-1,DP | ESPN 3
@@ -149,6 +151,8 @@ https://s2.bufaloweb.com/bufalo5/index.m3u8
 https://s2.bufaloweb.com/bufalo6/index.m3u8
 #EXTINF:-1,DP | ESPN PREMIUM
 http://181.209.38.115:8000/play/a00f/index.m3u8?hl
+#EXTINF:-1,DP | ESPN PRIME
+https://s2.bufaloweb.com/bufalo51/index.m3u8
 #EXTINF:-1,DP | DSPORTS
 http://45.188.229.33:8000/play/a1iw/index.m3u8
 #EXTINF:-1,DP | DSPORTS 2
@@ -158,7 +162,7 @@ http://38.210.105.10:8000/play/a0j5/index.m3u8
 #EXTINF:-1,DP | TNT SPORTS PREMIUM
 http://181.209.38.115:8000/play/a00j/index.m3u8?hl
 #EXTINF:-1,DP | TYC SPORTS
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/60.m3u8
+https://s3.bufaloweb.com/bufalo13/index.m3u8
 #EXTINF:-1,DP | TYC SPORTS FAN
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:-1,DP | FOX SPORTS
@@ -168,11 +172,13 @@ http://45.188.229.33:8000/play/a1dc/index.m3u8
 #EXTINF:-1,DP | FIFA +
 https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
 #EXTINF:-1,DP | WIN SPORTS
-http://181.78.8.199:8000/play/a0cc/index.m3u8
+https://s2.bufaloweb.com/bufalo53/index.m3u8
+#EXTINF:-1,DP | WIN SPORTS +
+https://s2.bufaloweb.com/bufalo56/index.m3u8
 
 
 #EXTINF:-1,CL | HISTORY
-http://181.78.8.199:8000/play/a0cv/index.m3u8
+https://s3.bufaloweb.com/bufalo26/index.m3u8
 #EXTINF:-1,CL | HISTORY 2
 http://181.78.8.199:8000/play/a0ag/index.m3u8
 #EXTINF:-1,CL | ANIMAL PLANET
@@ -180,7 +186,7 @@ http://181.78.8.199:8000/play/a0by/index.m3u8
 #EXTINF:-1,CL | DISCOVERY TURBO
 http://181.78.8.199:8000/play/a0ci/index.m3u8
 #EXTINF:-1,CL | DISCOVERY
-http://45.188.229.33:8000/play/a1ds/index.m3u8
+https://s2.bufaloweb.com/bufalo24/index.m3u8
 #EXTINF:-1,CL | DISCOVERY THEATER b
 http://38.210.3.64:8090/play/a0cx/index.m3u8
 #EXTINF:-1,CL | DISCOVERY ID 
