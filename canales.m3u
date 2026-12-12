@@ -84,13 +84,13 @@ https://s2.bufaloweb.com/bufalo25/index.m3u8
 #EXTINF:-1,CN | SONY CHANNEL
 http://181.78.8.199:8000/play/a0e6/index.m3u8
 #EXTINF:-1,CN | HBO
-http://38.190.100.202:8000/play/a0bc/index.m3u8
+https://s2.bufaloweb.com/bufalo15/index.m3u8
 #EXTINF:-1,CN | HBO 2
-http://38.190.100.202:8000/play/a04d/index.m3u8
+https://s2.bufaloweb.com/bufalo1/index.m3u8
 #EXTINF:-1,CN | HBO POP
 http://45.188.229.33:8000/play/a139/index.m3u8
 #EXTINF:-1,CN | HBO FAMILY
-http://38.190.100.202:8000/play/a0ba/index.m3u8
+https://s2.bufaloweb.com/bufalo16/index.m3u8
 #EXTINF:-1,CN | HBO +
 http://45.5.116.228:8000/play/a0l4/index.m3u8
 #EXTINF:-1,CN | HBO XTREME
