@@ -58,7 +58,7 @@ http://45.188.229.33:8000/play/a1dp/index.m3u8
 #EXTINF:-1,DB | DISCOVERY KIDS
 https://s2.bufaloweb.com/bufalo21/index.m3u8
 #EXTINF:-1,DB | PLUTO TV LOS SIMPSONS
-http://srv3.zcast.com.br/sim1al5/sim1al5/playlist.m3u8
+https://183.giatvcdn.com/ssh101/ssh101/simptestnews/chunks.m3u8
 #EXTINF:-1,DB | PLUTO TV SOUTH PARK
 https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8
 #EXTINF:-1,DB | PLUTO TV BOB ESPONJA
@@ -79,6 +79,8 @@ http://181.225.96.99:8000/play/a03d/index.m3u8
 http://181.225.96.99:8000/play/a01w/index.m3u8
 #EXTINF:-1,DB | DREAMWORKS
 http://138.59.177.78:9999/play/a00m/index.m3u8
+#EXTINF:-1,DB | ANIME MAX
+https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
 
 
 #EXTINF:-1,CN | CINEMAX
@@ -155,6 +157,16 @@ https://jmp2.uk/plu-5dd6ddb30a1d8a000908ed4c.m3u8
 http://181.225.96.99:8000/play/a01v/index.m3u8
 #EXTINF:-1,CN | FMH MOVIES
 http://181.225.96.99:8000/play/a01y/index.m3u8
+#EXTINF:-1,CN | MAXCINE
+https://183.giatvcdn.com/giatvplayout7/giatv-208138/playlist.m3u8
+#EXTINF:-1,CN | MAXCINE 2
+https://183.giatvcdn.com/giatvplayout7/giatv-209163/playlist.m3u8
+#EXTINF:-1,CN | MAXCINE COMEDY
+https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8
+#EXTINF:-1,CN | MAXCINE FAMILY
+https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8
+#EXTINF:-1,CN | MAXCINE KIDS
+https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
 
 
 #EXTINF:-1,DP | ESPN 1
@@ -170,7 +182,7 @@ http://181.209.38.115:8000/play/a00f/index.m3u8?hl
 #EXTINF:-1,DP | AMAZON PRIME
 https://s2.bufaloweb.com/bufalo51/index.m3u8
 #EXTINF:-1,DP | DSPORTS
-http://45.186.254.75:8000/play/a0en/index.m3u8
+http://191.97.59.33:8000/play/a09t/index.m3u8
 #EXTINF:-1,DP | DSPORTS 2
 http://38.252.208.34:40000/play/a0l5
 #EXTINF:-1,DP | DSPORTS +
