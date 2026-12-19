@@ -1,4 +1,6 @@
 #EXTM3U
+
+
 #EXTINF:-1,ARG | A24
 https://g5.mc-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/a24-100056_720p.m3u8
 #EXTINF:-1,ARG | AMERICA TV
@@ -14,7 +16,7 @@ http://200.80.230.125:5056/Live/04da096ba8a272db444ccd90d7ca36c4/telefe.playlist
 #EXTINF:-1,ARG | TN
 http://181.209.38.115:8000/play/a032/index.m3u8?hl
 #EXTINF:-1,ARG | EL NUEVE
-http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090564&extension=m3u8
+http://15.204.246.24:8080/elnueveHD/index.m3u8
 #EXTINF:-1,ARG | C5N
 http://200.80.230.125:5056/Live/04da096ba8a272db444ccd90d7ca36c4/c5n.playlist.m3u8
 #EXTINF:-1,ARG | TV PUBLICA
@@ -34,7 +36,7 @@ http://200.80.230.125:5056/Live/04da096ba8a272db444ccd90d7ca36c4/lntv.playlist.m
 
 
 #EXTINF:-1,DB | DISNEY CHANNEL
-http://181.225.96.99:8000/play/a08g/index.m3u8
+http://15.204.246.24:8080/DisneyHD/index.m3u8
 #EXTINF:-1,DB | DISNEY JR
 https://s2.bufaloweb.com/bufalo19/index.m3u8
 #EXTINF:-1,DB | NICK
@@ -50,13 +52,13 @@ https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8
 #EXTINF:-1,DB | TOONCAST
 http://181.78.8.199:8000/play/a09g/index.m3u8
 #EXTINF:-1,DB | CARTOON NETWORK
-http://181.78.8.199:8000/play/a095/index.m3u8
+http://15.204.246.24:8080/CartoonNetworkHD/index.m3u8
 #EXTINF:-1,DB | CARTOONITO
 http://181.78.8.199:8000/play/a09f/index.m3u8
 #EXTINF:-1,DB | ADULT SWIM
 http://152.231.29.139:8000/play/a0ho/index.m3u8
 #EXTINF:-1,DB | DISCOVERY KIDS
-https://s2.bufaloweb.com/bufalo21/index.m3u8
+http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8
 #EXTINF:-1,DB | LOS SIMPSONS
 https://183.giatvcdn.com/ssh101/ssh101/simptestnews/chunks.m3u8
 #EXTINF:-1,DB | PLUTO TV SOUTH PARK
@@ -77,7 +79,7 @@ http://181.78.8.199:8000/play/a09o/index.m3u8
 http://38.3.176.165:15002/play/a03b/index.m3u8
 #EXTINF:-1,DB | DREAMWORKS
 http://138.59.177.78:9999/play/a00m/index.m3u8
-#EXTINF:-1,DB | ANIME MAX
+#EXTINF:-1,DB | MAX ANIME
 https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
 #EXTINF:-1,DB | ENERGEEK RETRO
 https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=W3bEnerG33k2026
@@ -90,43 +92,43 @@ https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
 #EXTINF:-1,CN | CINEMAX
 https://s2.bufaloweb.com/bufalo2/index.m3u8
 #EXTINF:-1,CN | CINECANAL
-http://181.78.8.199:8000/play/a0bz/index.m3u8
+http://15.204.246.24:8080/CinecanalHD/index.m3u8
 #EXTINF:-1,CN | COMEDY CENTRAL
-https://s2.bufaloweb.com/bufalo25/index.m3u8
+http://15.204.246.24:8080/ComedyCentralHD/index.m3u
 #EXTINF:-1,CN | SONY CHANNEL
-http://181.78.8.199:8000/play/a0e6/index.m3u8
+http://15.204.246.24:8080/SonyHD/index.m3u8
+#EXTINF:-1,CN | SONY MOVIES
+http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
 #EXTINF:-1,CN | SONY CINE
 https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
 #EXTINF:-1,CN | HBO
-http://138.59.177.78:9999/play/a098/index.m3u8
+http://15.204.246.24:8080/HBOHD/index.m3u8
 #EXTINF:-1,CN | HBO 2
-http://138.59.177.78:9999/play/a096/index.m3u8
+http://15.204.246.24:8080/HBO2HD/index.m3u8
 #EXTINF:-1,CN | HBO POP
 http://45.188.229.33:8000/play/a139/index.m3u8
 #EXTINF:-1,CN | HBO FAMILY
-http://138.59.177.78:9999/play/a097/index.m3u8
+http://15.204.246.24:8080/HBOFamilyHD/index.m3u8
 #EXTINF:-1,CN | HBO +
-http://45.5.116.228:8000/play/a0l4/index.m3u8
+http://15.204.246.24:8080/HBOPlusHD/index.m3u8
 #EXTINF:-1,CN | HBO XTREME
 http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
 #EXTINF:-1,CN | TNT
-https://s2.bufaloweb.com/bufalo18/index.m3u8
+http://15.204.246.24:8080/TNTHD/index.m3u8
 #EXTINF:-1,CN | TNT SERIES
-http://181.205.130.194:4000/play/a0fv
-#EXTINF:-1,CN | TNT NOVELAS
-http://181.225.96.99:8000/play/a06d/index.m3u8
+http://15.204.246.24:8080/TNTSeriesHD/index.m3u8
 #EXTINF:-1,CN | SPACE
-https://s2.bufaloweb.com/bufalo16/index.m3u8
+http://15.204.246.24:8080/SPACEHD/index.m3u8
 #EXTINF:-1,CN | STAR CHANNEL
-http://181.78.8.199:8000/play/a0c9/index.m3u8
+http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
 #EXTINF:-1,CN | AXN
-http://45.188.229.33:8000/play/a1kr/index.m3u8
+http://15.204.246.24:8080/AXNHD/index.m3u8
 #EXTINF:-1,CN | UNIVERSAL TV
-http://181.78.79.131:8000/play/a0mw
+http://15.204.246.24:8080/UniversalHD/index.m3u8
 #EXTINF:-1,CN | STUDIO UNIVERSAL
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
 #EXTINF:-1,CN | WARNER TV
-http://45.228.234.30:16000/play/a01o/index.m3u8
+http://15.204.246.24:8080/WarnerChannelHD/index.m3u8
 #EXTINF:-1,CN | FX
 http://15.204.246.24:8080/FXHD/index.m3u8
 #EXTINF:-1,CN | AMC
@@ -202,7 +204,7 @@ http://64.76.72.182:8000/play/a0hn/index.m3u8
 #EXTINF:-1,DP | TNT SPORTS PREMIUM
 http://181.209.38.115:8000/play/a00j/index.m3u8?hl
 #EXTINF:-1,DP | TYC SPORTS
-https://s3.bufaloweb.com/bufalo13/index.m3u8
+http://15.204.246.24:8080/TyCSportsHD/index.m3u8
 #EXTINF:-1,DP | TYC SPORTS FAN
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:-1,DP | FOX SPORTS
@@ -219,33 +221,35 @@ https://s2.bufaloweb.com/bufalo56/index.m3u8
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 #EXTINF:-1,DP | DAZN
 http://200.50.155.180:8010/play/DAZN/index.m3u8
+#EXTINF:-1,DP | SKY SPORTS
+http://45.228.233.222:8000/play/a04w
 
 
 #EXTINF:-1,CL | A&E
 http://45.188.229.33:8000/play/a1al/index.m3u8
 #EXTINF:-1,CL | HISTORY
-https://s3.bufaloweb.com/bufalo26/index.m3u8
+http://15.204.246.24:8080/HistoryHD/index.m3u8
 #EXTINF:-1,CL | HISTORY 2
 http://181.78.8.199:8000/play/a0ag/index.m3u8
 #EXTINF:-1,CL | ANIMAL PLANET
-http://181.78.8.199:8000/play/a0by/index.m3u8
+http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8
 #EXTINF:-1,CL | DISCOVERY TURBO
 http://181.78.8.199:8000/play/a0ci/index.m3u8
 #EXTINF:-1,CL | DISCOVERY
 https://s2.bufaloweb.com/bufalo24/index.m3u8
 #EXTINF:-1,CL | DISCOVERY THEATER
-http://45.186.254.75:8000/play/a0fp/index.m3u8
+http://15.204.246.24:8080/DiscoveryTheaterHD/index.m3u8
 #EXTINF:-1,CL | DISCOVERY ID 
-http://181.78.8.199:8000/play/a07j/index.m3u8
+http://15.204.246.24:8080/DiscoveryIDHD/index.m3u8
 #EXTINF:-1,CL | DISCOVERY SCIENCE
 https://cdnbarinas.tvzamora.com/dscience/index.m3u8
 #EXTINF:-1,CL | DISCOVERY WORLD
-http://181.78.79.131:8000/play/a0n8
+http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
 #EXTINF:-1,CL | DISCOVERY TLC
 http://181.78.8.199:8000/play/a0ch/index.m3u8
 #EXTINF:-1,CL | DISCOVERY H&H
 http://181.78.8.199:8000/play/a071/index.m3u8
 #EXTINF:-1,CL | NAT GEO
-http://181.225.96.99:8000/play/a06w/index.m3u8
-#EXTINF:-1,CL | FMH ATLAS
-http://181.78.21.171:8000/play/a09c/index.m3u8
+http://15.204.246.24:8080/NatGeoHD/index.m3u8
+#EXTINF:-1,CL | EL GOURMET
+http://15.204.246.24:8080/ElGourmetHD/index.m3u8
