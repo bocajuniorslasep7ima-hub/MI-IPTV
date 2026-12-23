@@ -4,8 +4,8 @@
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 #EXTINF:-1,ARG | EL TRECE INT
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
-#EXTINF:-1,ARG | EL TRECE b
-http://181.209.38.115:8000/play/a00n/index.m3u8?hl
+#EXTINF:-1,ARG | EL TRECE
+https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 #EXTINF:-1,ARG | TELEFE
 http://15.204.246.24:8080/TelefeHD/index.m3u8
 #EXTINF:-1,ARG | EL NUEVE
@@ -70,6 +70,8 @@ https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=W3bEnerG33k2026
 https://live-evg13.tv360.bitel.com.pe/bitel/animetv/playlist.m3u8
 #EXTINF:-1,DB | MAXCINE KIDS
 https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
+#EXTINF:-1,DB | FMH ANIMOTION
+http://181.225.96.99:8000/play/a03d/index.m3u8
 
 
 #EXTINF:-1,CN | CINEMAX
@@ -77,7 +79,11 @@ https://s2.bufaloweb.com/bufalo2/index.m3u8
 #EXTINF:-1,CN | CINECANAL
 http://15.204.246.24:8080/CinecanalHD/index.m3u8
 #EXTINF:-1,CN | COMEDY CENTRAL
-http://15.204.246.24:8080/ComedyCentralHD/index.m3u
+http://186.33.40.97:8789/play/71
+#EXTINF:-1,CN | GOLDEN
+http://181.225.96.99:8000/play/a07g/index.m3u8
+#EXTINF:-1,CN | GOLDEN EDGE
+http://181.78.8.199:8000/play/a0ab/index.m3u8
 #EXTINF:-1,CN | SONY CHANNEL
 http://15.204.246.24:8080/SonyHD/index.m3u8
 #EXTINF:-1,CN | SONY MOVIES
@@ -162,8 +168,20 @@ https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/mast
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1,CN | ENT MOVIES
 https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1,CN | ENT CHANNEL
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1,CN | ENT DRAMA
+https://cdn.40mediagroup.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1,CN | ENT CLASSIC
+https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1,CN | ENT LIFE
+https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1,CN | POPCORN CENTRAL
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=16640
+#EXTINF:-1,CN | + MOVIE ACCION
+https://live-evg13.tv360.bitel.com.pe/bitel/+movieaccion/playlist.m3u8
+#EXTINF:-1,CN | MEMORIAS FILM
+http://181.225.96.100:8000/play/a022/index.m3u8
 
 
 #EXTINF:-1,DP | ESPN
@@ -182,6 +200,8 @@ http://186.33.40.97:8789/play/56
 http://186.33.40.97:8789/play/55
 #EXTINF:-1,DP | ESPN PREMIUM
 http://181.209.38.115:8000/play/a00f/index.m3u8?hl
+#EXTINF:-1,DP | ESPN PREMIUM 2
+http://181.225.96.99:8000/play/a06q/index.m3u8
 #EXTINF:-1,DP | AMAZON PRIME
 https://s2.bufaloweb.com/bufalo51/index.m3u8
 #EXTINF:-1,DP | DSPORTS
@@ -192,6 +212,8 @@ http://38.252.208.34:40000/play/a0l5
 http://64.76.72.182:8000/play/a0hn/index.m3u8
 #EXTINF:-1,DP | TNT SPORTS PREMIUM
 http://181.209.38.115:8000/play/a00j/index.m3u8?hl
+#EXTINF:-1,DP | TNT SPORTS PREMIUM 2
+http://190.108.83.69:8000/play/a03i/index.m3u8
 #EXTINF:-1,DP | TYC SPORTS
 http://15.204.246.24:8080/TyCSportsHD/index.m3u8
 #EXTINF:-1,DP | TYC SPORTS FAN
@@ -230,6 +252,8 @@ http://181.78.8.199:8000/play/a071/index.m3u8
 http://15.204.246.24:8080/NatGeoHD/index.m3u8
 #EXTINF:-1,CL | EL GOURMET
 http://15.204.246.24:8080/ElGourmetHD/index.m3u8
+#EXTINF:-1,CL | FMH ATLAS
+http://181.225.96.99:8000/play/a01u/index.m3u8
 #EXTINF:-1,CL | PASIONES
 http://186.33.40.97:8789/play/16
 #EXTINF:-1,CL | TNT NOVELAS
