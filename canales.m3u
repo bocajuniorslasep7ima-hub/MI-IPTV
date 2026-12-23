@@ -1,6 +1,5 @@
 #EXTM3U
 
-
 #EXTINF:-1,ARG | A24
 https://g5.mc-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/a24-100056_720p.m3u8
 #EXTINF:-1,ARG | AMERICA TV
@@ -12,7 +11,7 @@ https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 #EXTINF:-1,ARG | EL TRECE
 http://181.209.38.115:8000/play/a00n/index.m3u8?hl
 #EXTINF:-1,ARG | TELEFE
-http://200.80.230.125:5056/Live/04da096ba8a272db444ccd90d7ca36c4/telefe.playlist.m3u8
+http://15.204.246.24:8080/TelefeHD/index.m3u8
 #EXTINF:-1,ARG | TN
 http://181.209.38.115:8000/play/a032/index.m3u8?hl
 #EXTINF:-1,ARG | EL NUEVE
@@ -253,3 +252,13 @@ http://181.78.8.199:8000/play/a071/index.m3u8
 http://15.204.246.24:8080/NatGeoHD/index.m3u8
 #EXTINF:-1,CL | EL GOURMET
 http://15.204.246.24:8080/ElGourmetHD/index.m3u8
+#EXTINF:-1,CL | PASIONES
+http://186.33.40.97:8789/play/16
+#EXTINF:-1,CL | TNT NOVELAS
+http://186.33.40.97:8789/play/59
+#EXTINF:-1,CL | LAS ESTRELLAS
+http://186.33.40.97:8789/play/17
+#EXTINF:-1,CL | HOLA TV
+http://186.33.40.97:8789/play/69
+#EXTINF:-1,CL | LIFE TIME
+http://186.33.40.97:8789/play/93
