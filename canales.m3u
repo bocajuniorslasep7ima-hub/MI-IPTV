@@ -133,15 +133,15 @@ http://181.78.8.199:8000/play/a0ad/index.m3u8
 #EXTINF:-1,CN | DHE
 http://181.78.8.199:8000/play/a086/index.m3u8
 #EXTINF:-1,CN | UNIVERSAL CINEMA
-http://38.56.111.14:8000/play/a046/index.m3u8
+http://38.190.100.202:8000/play/a04z/index.m3u8
 #EXTINF:-1,CN | UNIVERSAL COMEDY
-http://38.56.111.14:8000/play/a047/index.m3u8
+http://38.190.100.202:8000/play/a04s/index.m3u8
 #EXTINF:-1,CN | UNIVERSAL CRIME
-http://38.56.111.14:8000/play/a048/index.m3u8
+http://38.190.100.202:8000/play/a05s/index.m3u8
 #EXTINF:-1,CN | UNIVERSAL PREMIERE
-http://38.56.111.14:8000/play/a049/index.m3u8
+http://38.190.100.202:8000/play/a04p/index.m3u8
 #EXTINF:-1,CN | UNIVERSAL REALITY
-http://38.56.111.14:8000/play/a04a/index.m3u8
+http://38.190.100.202:8000/play/a04r/index.m3u8
 #EXTINF:-1,CN | CINE FAMILIAR
 http://181.78.8.199:8000/play/a09p/index.m3u8
 #EXTINF:-1,CN | CINE HISPANO
